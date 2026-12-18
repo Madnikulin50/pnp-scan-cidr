@@ -8,8 +8,8 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/madnikulin50/lowcode/agents/sdk"
-	scancidr "github.com/madnikulin50/lowcode/agents/services/scan-cidr"
+	"github.com/madnikulin50/pnp-agent-sdk"
+	scancidr "github.com/madnikulin50/pnp-scan-cidr"
 )
 
 func main() {
