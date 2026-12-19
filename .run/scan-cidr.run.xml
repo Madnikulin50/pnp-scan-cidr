@@ -1,0 +1,16 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="scan-cidr (debug)" type="GoApplicationRunConfiguration" factoryName="Go Application">
+    <module name="pnp-scan-cidr" />
+    <working_directory value="$PROJECT_DIR$" />
+    <parameters value="--listen=:8089" />
+    <envs>
+    <env name="LOWCODE_API" value="http://localhost:3333" />
+    <env name="AGENT_SHARED_SECRET" value="" />
+    <env name="TOKEN" value="" />
+    </envs>
+    <kind value="PACKAGE" />
+    <package value="github.com/madnikulin50/pnp-scan-cidr/cmd/scan-cidr" />
+    <directory value="$PROJECT_DIR$" />
+    <method v="2" />
+  </configuration>
+</component>
